@@ -4,11 +4,11 @@ use aoc::{common, io};
 
 fn solve<const PART: usize>(input: &str) -> usize {
     let mut map: HashMap<usize, usize> = HashMap::new();
-    let numbers: Vec<usize> = input.lines().map(|x| io::parse_num(x)).collect();
+    let numbers: Vec<usize> = input.lines().map(io::parse_num).collect();
     for n in numbers {
         map.entry(n).and_modify(|v| *v += 1).or_insert(1);
     }
-    let mut pairs: Vec<(usize, usize)> = map.into_iter().map(|(k, v)| (k, v)).collect();
+    let mut pairs: Vec<(usize, usize)> = map.into_iter().collect();
     if PART == 1 {
         pairs.sort_by(|a, b| b.1.cmp(&a.1));
     } else {
