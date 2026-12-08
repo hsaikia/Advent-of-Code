@@ -60,17 +60,6 @@ pub fn minmax<T: Ord + Copy>(x: &T, y: &T) -> (T, T) {
     (*x.min(y), *x.max(y))
 }
 
-// pub fn timed<T: core::fmt::Debug>(input: &str, f: fn(&str) -> T, part1: bool) {
-//     let start = Instant::now();
-//     println!("Part #{} Answer {:?}", if part1 { 1 } else { 2 }, f(input));
-//     let duration = start.elapsed();
-//     println!(
-//         "Time elapsed in Part #{} is: {:?}",
-//         if part1 { 1 } else { 2 },
-//         duration
-//     );
-// }
-
 /// # Panics
 ///
 /// Panics if the file is not found or cannot be read.
