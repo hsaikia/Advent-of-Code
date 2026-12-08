@@ -91,8 +91,8 @@ fn solve<const PART1: bool>(input: &str) -> u32 {
 
 fn main() {
     if let Some(input) = common::get_input() {
-        common::timed(&input, solve::<true>, true);
-        common::timed(&input, solve::<false>, false);
+        aoc::timed!(1, solve::<true>, &input);
+        aoc::timed!(2, solve::<false>, &input);
     }
 }
 

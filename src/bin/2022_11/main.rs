@@ -227,6 +227,6 @@ fn part2() {
 }
 
 fn main() {
-    part1();
-    part2();
+    aoc::timed!(1, part1);
+    aoc::timed!(2, part2);
 }

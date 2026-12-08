@@ -46,8 +46,8 @@ fn solve<const WORDS: bool>(input: &str) -> usize {
 
 fn main() {
     if let Some(input) = common::get_input() {
-        common::timed(&input, solve::<false>, true);
-        common::timed(&input, solve::<true>, false);
+        aoc::timed!(1, solve::<false>, &input);
+        aoc::timed!(2, solve::<true>, &input);
     }
 }
 

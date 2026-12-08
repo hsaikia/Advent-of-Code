@@ -173,7 +173,7 @@ fn solve_parts<const PART1: bool>(input: &str) -> usize {
 fn main() {
     if let Some(input) = common::get_input() {
         //common::timed(&input, solve_parts::<true>, true);
-        common::timed(&input, solve_parts::<false>, false);
+        aoc::timed!(2, solve_parts::<false>, &input);
     }
 }
 

@@ -104,8 +104,8 @@ fn solve<const PART: usize, const MIN_CONNECTIONS: usize>(input: &str) -> usize 
 
 fn main() {
     if let Some(input) = common::get_input() {
-        common::timed(&input, solve::<1, 1000>, true);
-        common::timed(&input, solve::<2, 1000>, false);
+        aoc::timed!(1, solve::<1, 1000>, &input);
+        aoc::timed!(2, solve::<2, 1000>, &input);
     }
 }
 

@@ -137,10 +137,10 @@ fn analytic<const PART1: bool>(input: &str) -> usize {
 fn main() {
     if let Some(input) = common::get_input() {
         println!("Incremental Reduction");
-        common::timed(&input, incremental_reduction::<true>, true);
-        common::timed(&input, incremental_reduction::<false>, false);
+        aoc::timed!(1, incremental_reduction::<true>, &input);
+        aoc::timed!(2, incremental_reduction::<false>, &input);
         println!("\nAnalytic");
-        common::timed(&input, analytic::<true>, true);
-        common::timed(&input, analytic::<false>, false);
+        aoc::timed!(1, analytic::<true>, &input);
+        aoc::timed!(2, analytic::<false>, &input);
     }
 }

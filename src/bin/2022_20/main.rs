@@ -86,7 +86,7 @@ fn process_and_mix<const PART1: bool>(input: &str) -> i64 {
 
 fn main() {
     if let Some(input) = common::get_input() {
-        common::timed(&input, process_and_mix::<true>, true);
-        common::timed(&input, process_and_mix::<false>, false);
+        aoc::timed!(1, process_and_mix::<true>, &input);
+        aoc::timed!(2, process_and_mix::<false>, &input);
     }
 }

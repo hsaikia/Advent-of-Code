@@ -54,8 +54,8 @@ fn solve<const ITERATIONS: usize>(input: &str) -> usize {
 
 fn main() {
     if let Some(input) = common::get_input() {
-        common::timed(&input, solve::<25>, true);
-        common::timed(&input, solve::<75>, false);
+        aoc::timed!(1, solve::<25>, &input);
+        aoc::timed!(2, solve::<75>, &input);
     }
 }
 

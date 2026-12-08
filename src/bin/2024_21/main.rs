@@ -187,8 +187,8 @@ fn solve<const PART: usize, const ITERATIONS: usize>(input: &str) -> usize {
 
 fn main() {
     if let Some(input) = common::get_input() {
-        common::timed(&input, solve::<1, 2>, true);
-        common::timed(&input, solve::<2, 25>, false);
+        aoc::timed!(1, solve::<1, 2>, &input);
+        aoc::timed!(2, solve::<2, 25>, &input);
     }
 }
 

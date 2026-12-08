@@ -57,7 +57,7 @@ fn process_and_solve<const PART1: bool>(input: &str) -> usize {
 
 fn main() {
     if let Some(input) = common::get_input() {
-        common::timed(&input, process_and_solve::<true>, true);
-        common::timed(&input, process_and_solve::<false>, false);
+        aoc::timed!(1, process_and_solve::<true>, &input);
+        aoc::timed!(2, process_and_solve::<false>, &input);
     }
 }

@@ -111,8 +111,8 @@ fn solve<const PART: usize, const SECONDS: usize, const MAX_X: i64, const MAX_Y:
 
 fn main() {
     if let Some(input) = common::get_input() {
-        common::timed(&input, solve::<1, 100, 101, 103>, true);
-        common::timed(&input, solve::<2, 10000, 101, 103>, false);
+        aoc::timed!(1, solve::<1, 100, 101, 103>, &input);
+        aoc::timed!(2, solve::<2, 10000, 101, 103>, &input);
     }
 }
 

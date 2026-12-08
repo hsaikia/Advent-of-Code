@@ -52,8 +52,8 @@ fn part2(input: &str) -> u32 {
 
 fn main() {
     if let Some(input) = common::get_input() {
-        common::timed(&input, part1, true);
-        common::timed(&input, part2, false);
+        aoc::timed!(1, part1, &input);
+        aoc::timed!(2, part2, &input);
     }
 }
 

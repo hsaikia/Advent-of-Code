@@ -52,6 +52,6 @@ fn part1(input_lines: &str) -> String {
 
 fn main() {
     if let Some(input) = common::get_input() {
-        common::timed(&input, part1, true);
+        aoc::timed!(1, part1, &input);
     }
 }

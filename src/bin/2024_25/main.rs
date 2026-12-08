@@ -29,7 +29,7 @@ fn solve(input: &str) -> usize {
 
 fn main() {
     if let Some(input) = common::get_input() {
-        common::timed(&input, solve, true);
+        aoc::timed!(1, solve, &input);
     }
 }
 

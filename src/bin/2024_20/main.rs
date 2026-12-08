@@ -63,9 +63,8 @@ fn solve<const PICOSECONDS: usize, const CHEAT_PICOSECONDS: usize>(input: &str) 
 
 fn main() {
     if let Some(input) = common::get_input() {
-        //println!("{input:?}");
-        common::timed(&input, solve::<100, 2>, true);
-        common::timed(&input, solve::<100, 20>, false);
+        aoc::timed!(1, solve::<100, 2>, &input);
+        aoc::timed!(2, solve::<100, 20>, &input);
     }
 }
 

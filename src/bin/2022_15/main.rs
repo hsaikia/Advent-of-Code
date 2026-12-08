@@ -85,7 +85,7 @@ fn main() {
             ));
         }
 
-        part1(&coords, 2_000_000);
-        part2(&coords, 4_000_000);
+        aoc::timed!(1, part1, &coords, 2_000_000);
+        aoc::timed!(2, part2, &coords, 4_000_000);
     }
 }

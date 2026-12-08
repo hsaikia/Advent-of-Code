@@ -63,8 +63,8 @@ fn solve<const PART: usize, const SIZE: usize, const PART_1_BYTES: usize>(input:
 
 fn main() {
     if let Some(input) = common::get_input() {
-        common::timed(&input, solve::<1, 71, 1024>, true);
-        common::timed(&input, solve::<2, 71, 1024>, false);
+        aoc::timed!(1, solve::<1, 71, 1024>, &input);
+        aoc::timed!(2, solve::<2, 71, 1024>, &input);
     }
 }
 

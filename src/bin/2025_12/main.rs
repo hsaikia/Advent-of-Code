@@ -65,6 +65,6 @@ fn solve<const PART: usize>(input: &str) -> usize {
 
 fn main() {
     if let Some(input) = common::get_input() {
-        common::timed(&input, solve::<1>, true);
+        aoc::timed!(1, solve::<1>, &input);
     }
 }

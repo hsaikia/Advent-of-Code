@@ -52,6 +52,12 @@ pub struct Solver<T: Default + Clone + Debug> {
     variables: Vec<String>,
 }
 
+impl<T: Default + Clone + Debug> Default for Solver<T> {
+    fn default() -> Self {
+        Self::new()
+    }
+}
+
 impl<T: Default + Clone + Debug> Solver<T> {
     pub fn new() -> Self {
         Self {

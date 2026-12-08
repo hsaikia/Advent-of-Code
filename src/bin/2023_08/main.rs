@@ -82,7 +82,7 @@ fn process<const PART1: bool>(input: &str) -> usize {
 
 fn main() {
     if let Some(input) = common::get_input() {
-        common::timed(&input, process::<true>, true);
-        common::timed(&input, process::<false>, false);
+        aoc::timed!(1, process::<true>, &input);
+        aoc::timed!(2, process::<false>, &input);
     }
 }

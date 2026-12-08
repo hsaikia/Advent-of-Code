@@ -51,7 +51,7 @@ fn solve<const ROPE_SIZE: usize>(input: &str) -> usize {
 
 fn main() {
     if let Some(input) = common::get_input() {
-        common::timed(&input, solve::<2>, true);
-        common::timed(&input, solve::<10>, false);
+        aoc::timed!(1, solve::<2>, &input);
+        aoc::timed!(2, solve::<10>, &input);
     }
 }

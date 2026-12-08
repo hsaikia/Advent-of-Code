@@ -141,8 +141,8 @@ fn solve<const PART: usize>(input: &str) -> usize {
 fn main() {
     if let Some(input) = common::get_input() {
         //println!("{input:?}");
-        common::timed(&input, solve::<1>, true);
-        common::timed(&input, solve::<2>, false);
+        aoc::timed!(1, solve::<1>, &input);
+        aoc::timed!(2, solve::<2>, &input);
     }
 }
 
