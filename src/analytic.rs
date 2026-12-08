@@ -38,3 +38,7 @@ pub fn linear_equation<T: Copy + num::Integer>(
 
     Some((num_x / den, num_y / den))
 }
+
+pub fn assert_close(a: f64, b: f64) {
+    assert!((a - b).abs() < 1e-4, "expected {b}, got {a}");
+}
