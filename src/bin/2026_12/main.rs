@@ -95,7 +95,7 @@ fn solve(input: &str) -> usize {
         map.insert(id, (grid1, grid2));
     }
 
-    let entry_exist_points = [
+    let entry_exit_points = [
         (0, grid_size / 2),             // North / Up (0)
         (grid_size / 2, grid_size - 1), // East / Right (1)
         (grid_size / 2, 0),             // West / Left (2)
@@ -106,7 +106,7 @@ fn solve(input: &str) -> usize {
     for (id, (_, g)) in map.iter() {
         for i in 0..4 {
             for j in i + 1..4 {
-                if let Some(sp) = shortest_path(g, entry_exist_points[i], entry_exist_points[j]) {
+                if let Some(sp) = shortest_path(g, entry_exit_points[i], entry_exit_points[j]) {
                     shortest_map.insert((*id, i, j, 0), sp);
                     shortest_map.insert((*id, j, i, 0), sp);
                 }
@@ -120,9 +120,9 @@ fn solve(input: &str) -> usize {
                 for j in i + 1..4 {
                     if let Some(sp) = shortest_path_recursive(
                         g,
-                        entry_exist_points[i],
+                        entry_exit_points[i],
                         i,
-                        entry_exist_points[j],
+                        entry_exit_points[j],
                         j,
                         depth,
                         &shortest_map,
